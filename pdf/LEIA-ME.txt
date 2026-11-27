@@ -1,7 +1,7 @@
 DESCRIÇÕES DE CARGO — WAP
 ============================================================
 
-329 descrições · dados de 25/11/2026 16:46
+329 descrições · dados de 27/11/2026 15:03
 
 Cada PDF tem exatamente a mesma formatação do "Gerar PDF" da página
 de consulta: é produzido pelo mesmo motor de impressão do navegador,
